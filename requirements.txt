@@ -1,0 +1,3 @@
+# Personal Finance Manager dependencies
+# Only standard Python libraries are used
+# Tested with Python 3.10+
